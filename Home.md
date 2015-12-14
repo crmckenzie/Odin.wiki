@@ -1,7 +1,5 @@
 # Odin
 
-[![Build status](https://ci.appveyor.com/api/projects/status/4s75vka56cos0h87/branch/master?svg=true)](https://ci.appveyor.com/project/crmckenzie/odin/branch/master)
-
 In the .NET space there are a number of good libraries to handle run-of-the-mill command line argument parsing.
 My current favorite is a nuget package called simply [CommandLineParser].
 So why write a new one?
@@ -44,27 +42,10 @@ I wondered if it would be possible to use a combination of reflection and conven
 * Odin should automatically parse arguments into common framework types
   * Odin should allow overrideble parsing algorithms.
 
-## Back of the Paper Napkin Usage Design
+[Examples]
 
-```csharp
-[DefaultAction("DoSomething")]
-[Description("This is the default controller")]
-public class DefaultController : Controller
-{
-    [Action]
-    [Description("A description of the DoSomething() method.")]
-    public void DoSomething(
-        [Description("Lorem ipsum dolor sit amet, consectetur adipiscing elit")]
-        string argument1 = "value1-not-passed", 
-        [Description("sed do eiusmod tempor incididunt ut labore et dolore magna aliqua")]
-        string argument2 = "value2-not-passed", 
-        [Description("Ut enim ad minim veniam")]
-        string argument3 = "value3-not-passed")
-    {
-        // do something here
-    }
-}
-```
+
 
 [CommandLineParser]:https://www.nuget.org/packages/CommandLineParser
+[Examples]:Examples.md
 [thor]:http://whatisthor.com
