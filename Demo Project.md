@@ -65,7 +65,7 @@ public class KatasCommand : Command
 }
 ```
 
-** Usage (using default [HyphenCase conventions])**
+** Usage (using default [[HyphenCase Conventions]])**
 
 ```cmd
 exe hello --who "world"                 # explicit invocation
@@ -78,5 +78,3 @@ exe katas -i 11                         # subcommand + default action + argument
 exe katas 11                            # subcommand + default action + implicit argument by order
 exe katas prime-factors --input 27      # subcommand + non-default action + explicit argument
 ```
-
-[HyphenCase conventions]:HyphenCase\ conventions.md
