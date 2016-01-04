@@ -1,6 +1,4 @@
-# Demo Project
-
-This code can be found with the source. When you compile the source, the Odin.Demo project provides a working executable with the code necessary to make the executable run. Hopefully the code below will give you an idea of what Odin can do for you and your Console Application project.
+This code can be found with the source code. When you compile the source, the Odin.Demo project provides a working executable with the code necessary to make the executable run. Hopefully the code below will give you an idea of what Odin can do for you and your Console Application project.
 
 ** Code **
 

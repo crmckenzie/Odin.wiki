@@ -1,5 +1,3 @@
-# Testability
-
 The routing and parsing behavior of the command tree can be tested
 without invoking commands.
 

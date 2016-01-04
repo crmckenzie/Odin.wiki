@@ -1,5 +1,3 @@
-# Best Practices
-
 Odin-Commands was written to be relatively unintrusive to your existing code.
 
 **Do**

@@ -1,5 +1,3 @@
-# Conventions
-
 Odin-Commands is conventions-based. Conventions define the way command-line options will be interpreted and parsed.
 
 The built-in conventions are:

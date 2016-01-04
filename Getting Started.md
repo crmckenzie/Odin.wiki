@@ -1,5 +1,3 @@
-# Getting Started
-
 Create a class that inherits `Command`. Add an `[Action]`. Execute.
 
 

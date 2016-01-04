@@ -1,5 +1,3 @@
-# HelpWriter
-
 The built-in HelpWriter implementation will generate help documentation for your
 command tree.
 

@@ -1,5 +1,3 @@
-# Validation
-
 `Command` provides a `Validate` method that reports the following issues with the root command and all subcommands:
 
 * Only one default action per command

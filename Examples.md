@@ -1,5 +1,3 @@
-# Examples
-
 ## Demo
 
 You can always checkout the [[Demo Project]] for a working example of an Odin CLI.

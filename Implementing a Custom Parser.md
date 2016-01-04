@@ -1,5 +1,3 @@
-# Implementing a Custom Parser
-
 Custom parsers have 2 requirements. They must
 
 1) Implement `Odin.Parsing.IParser`

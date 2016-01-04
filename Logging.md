@@ -1,5 +1,3 @@
-# Logging
-
 Commands have a built-in method for writing to a Logger. The Default Logger is the `Odin.Logging.ConsoleLogger`. The ConsoleLogger writes messages to the following targets:
 
 |Level|Target|
