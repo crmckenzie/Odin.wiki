@@ -25,13 +25,17 @@ In ASP .NET MVC, urls are routed to the appropriate controller and action by con
 In addition, little manual wiring is required because ASP .NET MVC can discover and instantiate the controller easily at runtime.
 I wondered if it would be possible to use a combination of reflection and convention to create a command-line application in C#.
 
-# Extensibility
+## Extensibility
 
 All of the major functional components of Odin are overridable.
 
 * [[Conventions]]
 * [[Logging]]
 * [[HelpWriter]]
+
+## Other Features
+
+Odin-Commands was designed with [[Testability]] and [[Validation]] in mind.
 
 [CommandLineParser]:https://www.nuget.org/packages/CommandLineParser
 [thor]:http://whatisthor.com
