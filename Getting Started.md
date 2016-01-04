@@ -1,7 +1,7 @@
 Create a class that inherits `Command`. Add an `[Action]`. Execute.
 
 
-** Sample Command **
+**Sample Command**
 
 ```csharp
 [Description("This is an Odin-Command that provides an implementation of 'hello world'.")]
