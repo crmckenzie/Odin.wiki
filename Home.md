@@ -12,6 +12,8 @@ What if CLI's could be as easy to structure and execute as ASP .NET MVC applicat
 Install-Package Odin-Commands -Pre
 ```
 
+Then review [[Getting Started]].
+
 ## Inspired By Thor
 
 I've done some work with Ruby over the last couple of years and I was really impressed with the feature set offered by a ruby project called [thor]
