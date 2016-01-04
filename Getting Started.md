@@ -21,7 +21,7 @@ public class HelloWorldCommand : Command
 }
 ```
 
-*Sample Program*
+**Sample Program**
 
 ```csharp
 class Program
