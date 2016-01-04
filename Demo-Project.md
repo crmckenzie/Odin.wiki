@@ -1,6 +1,6 @@
 This code can be found with the source code. When you compile the source, the Odin.Demo project provides a working executable with the code necessary to make the executable run. Hopefully the code below will give you an idea of what Odin can do for you and your Console Application project.
 
-** Code **
+**Code**
 
 ```csharp
 public class RootCommand : Command
@@ -63,7 +63,7 @@ public class KatasCommand : Command
 }
 ```
 
-** Usage (using default [[HyphenCase Conventions]])**
+**Usage (using default [[HyphenCase Conventions]])**
 
 ```cmd
 exe hello --who "world"                 # explicit invocation
